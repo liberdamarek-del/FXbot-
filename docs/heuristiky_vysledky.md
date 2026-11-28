@@ -1,4 +1,4 @@
-# Heuristický model – registr pravidel (2026-11-21)
+# Heuristický model – registr pravidel (2026-11-28)
 
 _Generuje `python scripts/heuristiky.py prepocet`. Data do 2026-09-30. Metodika: docs/HEURISTIKY.md. Výnosy jsou v % ceny po nákladech (spread + skluz), na jednu predikci._
 
