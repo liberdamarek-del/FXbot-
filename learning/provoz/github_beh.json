@@ -36,8 +36,8 @@
   }
  },
  "patek": {
-  "beh": "https://github.com/liberdamarek-del/FXbot-/actions/runs/46082467342",
-  "cas": "2026-11-27T23:26+00:00",
+  "beh": "https://github.com/liberdamarek-del/FXbot-/actions/runs/47450205341",
+  "cas": "2026-12-04T23:53+00:00",
   "diagnostika": {
    "chyby": [],
    "souhrn": {
@@ -47,10 +47,10 @@
    }
   },
   "klice": {
-   "denni": "2026-11-27",
-   "hodina": "2026-11-27T23",
-   "patek": "2026-11-27",
-   "uceni": "2026-11-28"
+   "denni": "2026-12-04",
+   "hodina": "2026-12-04T23",
+   "patek": "2026-12-04",
+   "uceni": "2026-12-05"
   }
  },
  "uceni": {
