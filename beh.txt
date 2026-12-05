@@ -1,0 +1,14 @@
+data pripravena
+  1D: masky a predikce 12 s
+  4H: masky a predikce 23 s
+  pravidel 5760 (odvozených 180), statistiky 32 s
+registr: 5760 pravidel {'AKTIVNÍ': 0, 'SLABÁ': 410, 'NEOVĚŘENÁ': 1350, 'NEFUNKČNÍ': 3135, 'OVERFIT/NESTABILNÍ': 865} | zmen stavu 0 | 326 s
+sampion: CH-009 (12 paru) + stop_4_atr + signal_i_rsi3 + v3_zavrit_pred_cb_zisk
+sampion: CH-009 (12 paru) + velikost_podle_volatility + signal_i_rsi3 + zavrit_pred_cb_zisk
+sampion beze zmeny
+STAV 2026-12-05T16:07+00:00 | data do 2026-12-04 | patek: True
+DIAGNOSTIKA {'OK': 36, 'VAROVANI': 10, 'CHYBA': 0}
+SIGNALY 0
+MODEL uzavreno 5, ziskovych 3, prumer 1.5 % marze
+DENIK uzavreno None, ziskovych None, otevreno 0
+HEURISTIKY nove 0, vyhodnoceno ted 0, otevreno 46
