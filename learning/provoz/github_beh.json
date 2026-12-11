@@ -1,7 +1,7 @@
 {
  "denni": {
-  "beh": "https://github.com/liberdamarek-del/FXbot-/actions/runs/48514939540",
-  "cas": "2026-12-10T09:29+00:00",
+  "beh": "https://github.com/liberdamarek-del/FXbot-/actions/runs/48705351262",
+  "cas": "2026-12-11T03:32+00:00",
   "diagnostika": {
    "chyby": [],
    "souhrn": {
@@ -11,10 +11,10 @@
    }
   },
   "klice": {
-   "denni": "2026-12-09",
-   "hodina": "2026-12-10T09",
+   "denni": "2026-12-10",
+   "hodina": "2026-12-11T03",
    "patek": "",
-   "uceni": "2026-12-10"
+   "uceni": "2026-12-11"
   }
  },
  "hodina": {
