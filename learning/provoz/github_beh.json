@@ -54,19 +54,19 @@
   }
  },
  "uceni": {
-  "beh": "https://github.com/liberdamarek-del/FXbot-/actions/runs/49036601247",
-  "cas": "2026-12-12T23:10+00:00",
+  "beh": "https://github.com/liberdamarek-del/FXbot-/actions/runs/49052696296",
+  "cas": "2026-12-13T02:01+00:00",
   "diagnostika": {
    "chyby": [],
    "souhrn": {
     "CHYBA": 0,
     "OK": 36,
-    "VAROVANI": 10
+    "VAROVANI": 2
    }
   },
   "klice": {
    "denni": "2026-12-11",
-   "hodina": "2026-12-12T23",
+   "hodina": "2026-12-13T02",
    "patek": "",
    "uceni": "2026-12-13"
   }
