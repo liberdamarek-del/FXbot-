@@ -1,0 +1,31 @@
+data pripravena
+heuristiky: sazby nedostupne (FileNotFoundError)
+heuristiky: VIX nedostupny (FileNotFoundError)
+  1D: masky a predikce 9 s
+  4H: masky a predikce 18 s
+  pravidel 5758 (odvozených 178), statistiky 24 s
+registr: 5758 pravidel {'AKTIVNÍ': 0, 'SLABÁ': 406, 'NEOVĚŘENÁ': 1462, 'NEFUNKČNÍ': 3045, 'OVERFIT/NESTABILNÍ': 845} | zmen stavu 113 | 25 s
+Traceback (most recent call last):
+  File "/home/runner/work/FXbot-/FXbot-/scripts/self_learn.py", line 770, in <module>
+    raise SystemExit(main(sys.argv[1:]))
+                     ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/FXbot-/FXbot-/scripts/self_learn.py", line 735, in main
+    mark = data_mark(state["config"])
+  File "/home/runner/work/FXbot-/FXbot-/scripts/self_learn.py", line 704, in data_mark
+    rates = P.monthly_rates()
+  File "/home/runner/work/FXbot-/FXbot-/src/core/rates.py", line 47, in monthly_rates
+    for d, v in read_fred(sid):
+                ~~~~~~~~~^^^^^
+  File "/home/runner/work/FXbot-/FXbot-/src/core/rates.py", line 15, in read_fred
+    for line in (paths.FRED_DIR / f"{series_id}.csv").read_text().strip().splitlines()[1:]:
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/pathlib/_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/pathlib/_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/FXbot-/FXbot-/data/research/fred/IR3TIB01USM156N.csv'

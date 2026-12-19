@@ -1,0 +1,8 @@
+{
+ "title": "FXBOT: běh bez výsledku",
+ "lines": [
+  "data/live/stav.json chybí – běh selhal před aktualizací."
+ ],
+ "priority": 4,
+ "poslat": true
+}
