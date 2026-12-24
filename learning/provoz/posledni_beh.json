@@ -1,7 +1,7 @@
 {
- "cas": "2026-12-23T23:31+00:00",
+ "cas": "2026-12-24T01:23+00:00",
  "rutina": "denni",
- "lehky": false,
+ "lehky": true,
  "diagnostika": {
   "souhrn": {
    "OK": 35,
