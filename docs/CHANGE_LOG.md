@@ -1055,3 +1055,9 @@ Rozhodnutí uživatele 22. 10. 2026 (týden souběhu, pak přepnout) a potvrzen�
 * NEOVĚŘENO do prvních ostrých běhů: ukládání robotem do `main` (krok se ve stínovém režimu vždy přeskakoval), hodinové
   stahování z Yahoo, zda GitHub počítá commity robota jako aktivitu (60 dní).
 * `python fxbot.py test`: 15 testů, 0 selhání.
+
+## R-055 - projekt zastaven (2026-12-30)
+
+Rozhodnutí uživatele: bot se neosvědčil, zastavit veškerou činnost. Na GitHubu zakázány workflow fxbot-denni, fxbot-uceni
+a fxbot-testy (stav disabled_manually); naplánované úlohy Claude byly vypnuté už dříve (ověřeno). Model, data a kód beze změny.
+Návrat: jen na výslovný pokyn uživatele (povolit workflow v záložce Actions).

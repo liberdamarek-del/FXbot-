@@ -1,5 +1,9 @@
 # FXBOT - instructions for Claude sessions
 
+**PROJECT STOPPED (user's decision 2026-12-30, R-055): it did not prove itself. Run nothing: no jobs, downloads, notifications
+or learning. All GitHub Actions workflows are disabled and all FXBOT Claude scheduled tasks are switched off. Do not enable
+or start any of them unless the user explicitly asks. This overrides everything below (kept as reference).**
+
 User: Czech, layperson; answer in Czech, plainly. Project rules: no live order execution (broker
 read-only), no fabricated data, tests only via `python fxbot.py test` (isolated DB), no automatic
 promotion of model changes without the walk-forward gate (`scripts/self_learn.py`), every change in

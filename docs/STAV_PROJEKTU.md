@@ -5,6 +5,8 @@ Stavy: **HOTOVO/OVĚŘENO** (funguje a ověřilo se testem nebo daty), **ROZPRAC
 zdroj nebo rozhodnutí), **NEOVĚŘENO** (předpoklad bez důkazu), **CHYBA** (známá chyba).
 Podrobná historie změn: `docs/CHANGE_LOG.md`, pokusy učení: `docs/UCENI_LOG.md`._
 
+**PROJEKT ZASTAVEN 2026-12-30 (R-055, rozhodnutí uživatele): všechny workflow na GitHubu i úlohy Claude jsou vypnuté, nic se nestahuje ani neposílá. Nespouštět bez výslovného pokynu uživatele.**
+
 Poslední revize: 2026-11-12 (R-054 GitHub v ostrém režimu, úlohy Claude vypnuté, oprava falešné CHYBY při učení; R-053 nastavení Claude Code: kratší CLAUDE.md, hooky); předtím 2026-10-28 (středeční učení bez změny modelu; R-050 provoz na GitHubu, fáze 1 a 2 sloučené do main).
 
 ## 1. Účel
